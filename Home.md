@@ -1,3 +1,3 @@
 Wiki Vivo EHESS
 
-[Macro-phasing du projet]([macro-phasing])
+[Macro-phasing du projet](macro-phasing)
