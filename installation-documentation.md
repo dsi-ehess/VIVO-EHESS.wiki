@@ -22,11 +22,15 @@ Depuis https://github.com/dsi-ehess et à la place des projets listés [ici](htt
 
 ### Fichier eclipse.ini
 
-Parmi les paramètre indiqués ici : https://wiki.uqam.ca/display/VIVOPUB/3.2.+Installing+UQAM-DEV+R.3#id-3.2.InstallingUQAM-DEVR.3-1.3Setting-upEclipseinifile 
+Parmi les paramètre indiqués [à la section 3.2 du guide d'installation UQAM-DEV](https://wiki.uqam.ca/display/VIVOPUB/3.2.+Installing+UQAM-DEV+R.3#id-3.2.InstallingUQAM-DEVR.3-1.3Setting-upEclipseinifile) notez que le paramètre : 
 
-`--add-modules=ALL-SYSTEM`
+`--add-modules=ALL-SYSTEM `
 
-peut ne pas fonctionner et devoir être retiré
+peut empêcher le démarrage d'Eclipse.
+
+Cf. https://stackoverflow.com/a/46810574
+
+Il faut alors le retirer.
 
 ### Build path
 Eclipse peut ne pas comporter les bons _build paths_ ce qui fait apparaître le code en souligné rouge.
