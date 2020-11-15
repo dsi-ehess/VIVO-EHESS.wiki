@@ -31,9 +31,11 @@ peut ne pas fonctionner et devoir être retiré
 ### Build path
 Eclipse peut ne pas comporter les bons build paths ce qui fait apparaître le code en souligné rouge.
 * Vérifier les source folders 
+
 C'est souvent "src" qui est désigné comme source folder alors qu'il faudrait "src/main/java" : par exemple, sur vitro-api.
 
 * Ajouter au projet le runtime Tomcat 8.5 
+
 https://howtodoinjava.com/eclipse/solved-the-superclass-javax-servlet-http-httpservlet-was-not-found-on-the-java-build-path-in-eclipse/
 
 * Pour le reste, les propositions d'Eclipse ("fix setup") sont généralement les bonnes.
