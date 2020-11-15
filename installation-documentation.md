@@ -4,7 +4,7 @@ Cette documentation ne comporte que les points qui divergent avec le guide UQAM 
 
 ## Liste des projets à installer
 
-Depuis https://github.com/dsi-ehess et à la place des projets listés ici : https://wiki.uqam.ca/display/VIVOPUB/3.3.+Local+VIVO+implementation+with+UQAM-DEV+R.3%3A+from+scratch+to+execution#id-3.3.LocalVIVOimplementationwithUQAM-DEVR.3:fromscratchtoexecution-2.CloningVIVOandVIVOinstallerrepositories : 
+Depuis https://github.com/dsi-ehess et à la place des projets listés [ici](https://wiki.uqam.ca/display/VIVOPUB/3.3.+Local+VIVO+implementation+with+UQAM-DEV+R.3%3A+from+scratch+to+execution#id-3.3.LocalVIVOimplementationwithUQAM-DEVR.3:fromscratchtoexecution-2.CloningVIVOandVIVOinstallerrepositories) :+1: 
 
 * vitro-EHESS
 * vitro-fr_FR
@@ -29,12 +29,12 @@ Parmi les paramètre indiqués ici : https://wiki.uqam.ca/display/VIVOPUB/3.2.+I
 peut ne pas fonctionner et devoir être retiré
 
 ### Build path
-Eclipse peut ne pas comporter les bons build paths ce qui fait apparaître le code en souligné rouge.
-* Vérifier les source folders 
+Eclipse peut ne pas comporter les bons _build paths_ ce qui fait apparaître le code en souligné rouge.
+* Vérifier les _source folders_
 
 C'est souvent "src" qui est désigné comme source folder alors qu'il faudrait "src/main/java" : par exemple, sur vitro-api.
 
-* Ajouter au projet le runtime Tomcat 8.5 
+* Ajouter au projet le _runtime_ Tomcat 8.5 
 
 https://howtodoinjava.com/eclipse/solved-the-superclass-javax-servlet-http-httpservlet-was-not-found-on-the-java-build-path-in-eclipse/
 
